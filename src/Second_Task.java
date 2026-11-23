@@ -11,6 +11,6 @@ public class Second_Task {
                 b++;
             }
         }
-        System.out.println(b);
+        System.out.println("Consonants = " + b);
     }
 }
